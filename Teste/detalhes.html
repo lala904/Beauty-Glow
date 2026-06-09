@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalhes</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: lightpink;
+      color: black;
+    }
+
+    .box {
+      background: white;
+      border: 1px solid deeppink;
+      padding: 30px;
+      border-radius: 20px;
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    img {
+      border-radius: 15px;
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+    }
+
+    .btn-gold {
+      background: #ff75af;
+      color: black;
+      border: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="box">
+
+    <img id="imagem">
+
+    <h2 id="titulo" class="mt-3"></h2>
+    <p id="descricao" class="text-secondary"></p>
+
+    <a href="index.html" class="btn btn-gold mt-3">Voltar</a>
+
+  </div>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const tipo = params.get("tipo");
+  
+    const titulo = document.getElementById("titulo");
+    const descricao = document.getElementById("descricao");
+    const imagem = document.getElementById("imagem");
+  
+    const dados = {
+      glow: {
+        titulo: "Make Glow",
+        descricao: "✨ Make Glow é um estilo de maquiagem que valoriza a pele iluminada, saudável e com aspecto natural. O objetivo é criar um brilho suave e radiante, destacando os pontos altos do rosto com produtos como iluminador, blush e bases de acabamento luminoso. Perfeita para quem busca leveza, frescor e um visual elegante, a make glow realça a beleza natural e proporciona um efeito de pele viçosa e cheia de vida.",
+        imagem: "img6.jpg"
+      },
+      esfumado: {
+        titulo: "Olho Esfumado",
+        descricao: "Olho Esfumado é uma técnica clássica de maquiagem que cria um efeito suave e elegante ao misturar sombras de forma gradual, sem marcações aparentes. Versátil e sofisticado, o esfumado pode ser feito com tons neutros para um visual delicado ou com cores mais intensas para uma produção marcante. Essa técnica valoriza o olhar, adiciona profundidade aos olhos e é perfeita para diversas ocasiões.",
+        imagem: "img5.jpg"
+      },
+      boca: {
+        titulo: "Boca Marcante",
+        descricao: "Boca Marcante é uma tendência de maquiagem que destaca os lábios como o ponto principal da produção. Com cores intensas, acabamento impecável e contornos bem definidos, ela transmite elegância, confiança e personalidade. Seja com tons clássicos como o vermelho ou com cores modernas e vibrantes, uma boca marcante é capaz de transformar qualquer visual e deixar a maquiagem ainda mais poderosa.",
+        imagem: "img4.jpg"
+      }
+    };
+  
+    if (dados[tipo]) {
+      titulo.innerText = dados[tipo].titulo;
+      descricao.innerText = dados[tipo].descricao;
+      imagem.src = dados[tipo].imagem;
+    } else {
+      titulo.innerText = "Nenhum conteúdo encontrado 😢";
+      descricao.innerText = "Volte e selecione uma opção válida.";
+    }
+  </script>
+
+</body>
+</html>

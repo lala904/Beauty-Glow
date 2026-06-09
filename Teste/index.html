@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty Glow</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Ícones -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      background: lightpink;
+      color: black;
+    }
+
+    .navbar {
+      background: #000;
+    }
+
+    .carousel img {
+      height: 450px;
+      object-fit: cover;
+    }
+
+    .section-title {
+      margin-top: 60px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid deeppink;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px deeppink;
+    }
+
+    .icon-circle {
+      width: 60px;
+      height: 60px;
+      background: #ff75a7;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px;
+      color: black;
+      font-size: 25px;
+    }
+
+    .btn-gold {
+      background: #ff75a7;
+      border: none;
+      color: black;
+    }
+
+    footer {
+      background: black;
+      color: white;
+      padding: 25px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">💄 Beauty Glow</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tendencias">Tendências</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CARROSSEL -->
+<div id="banner" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="img1.png" class="d-block w-100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="img2.png" class="d-block w-100">
+    </div>
+
+    <div class="carousel-item">
+      <img src="img3.png" class="d-block w-100">
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#banner" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#banner" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- TENDÊNCIAS -->
+<div class="container text-center section-title" id="tendencias">
+  <h2 class="fw-bold">Tendências de Maquiagem</h2>
+  <p class="text-black">Explore estilos modernos e elegantes ✨</p>
+</div>
+
+<div class="container">
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card p-4 text-center">
+        <div class="icon-circle">
+          <i class="bi bi-brightness-high"></i>
+        </div>
+        <h5>Make Glow</h5>
+        <p>Pele iluminada com acabamento natural.</p>
+        <a href="detalhes.html?tipo=glow" class="btn btn-gold">Saiba mais</a>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-4 text-center">
+        <div class="icon-circle">
+          <i class="bi bi-eye"></i>
+        </div>
+        <h5>Olho Esfumado</h5>
+        <p>Elegante e marcante para eventos noturnos.</p>
+        <a href="detalhes.html?tipo=esfumado" class="btn btn-gold">Saiba mais</a>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card p-4 text-center">
+        <div class="icon-circle">
+          <i class="bi bi-heart-fill"></i>
+        </div>
+        <h5>Boca Marcante</h5>
+        <p>Batom vibrante que destaca seu look.</p>
+        <a href="detalhes.html?tipo=boca" class="btn btn-gold">Saiba mais</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SOBRE -->
+<div class="container text-center section-title" id="sobre">
+  <h2 class="fw-bold">Sobre a Beauty Glow</h2>
+  <p class="text-black">
+    A Beauty Glow é um site para as últimas tendência de maquiagem e ambito de beleza para você ficar por dentro de tudo!
+  </p>
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center">
+  <p>© 2026 Beauty Glow • Desenvolvido para você 💅✨</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
